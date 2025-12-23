@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Just an Art Student</title>
+  <style>
+  
+    :root {
+      --dark-blue: #0a2540;   /* biru gelap */
+      --light-blue: #ADD8E6;  /* biru muda */
+      --text: #ffffff;
+    }
+
+    /* Reset ringkas */
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Bahnschrift SemiBold Condensed", Arial, sans-serif;
+      background: var(--light-blue);
+      padding-top: 64px; /* ruang supaya kandungan tidak ditindih navbar */
+    }
+
+    /* Menu bar atas */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 64px;
+      background: var(--dark-blue);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      z-index: 1000;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      object-fit: cover;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      color: var(--text);
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background 0.2s ease, opacity 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      background: rgba(255,255,255,0.12);
+      opacity: 0.95;
+    }
+
+    /* Butang tindakan (optional) */
+    .cta {
+      background: #1f6feb;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .cta:hover { background: #ffffff; }
+
+    /* Responsif ringkas */
+    @media (max-width: 640px) {
+      .nav-links {
+        gap: 10px;
+      }
+      .brand span {
+        font-size: 14px;
+      }
+    }
+
+    /* Kandungan contoh */
+    .content {
+      max-width: 900px;
+      margin: 24px auto;
+      background: rgba(255,255,255,0.85);
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    }
+    body {
+      margin: 0;
+      font-family: "Bahnschrift SemiBold Condensed", Arial, sans-serif;
+      background-image: url('background.jpg'); /* gantikan dengan URL gambar anda */
+      background-size: cover;
+      background-position: center;
+    }
+    .container {
+      background-color: #ffffff; /* biru muda */
+      margin: 20px auto;
+      padding: 20px;
+      max-width: 900px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      text-align: justify;
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    img, iframe, audio {
+      display: block;
+      margin: 0 auto 20px auto;
+      max-width: 100%;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+    table, th, td {
+      border: 1px solid #333;
+    }
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    input, textarea, button {
+      padding: 10px;
+      border: 1px solid #333;
+      border-radius: 5px;
+    }
+    button {
+      background-color: #0a2540;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #333;
+    }
+  </style>
+
+</head>
+<body>
+
+ <!-- Menu bar biru gelap di atas sekali -->
+  <nav class="navbar">
+    <div class="brand">
+      <span>About My Self</span>
+    </div>  
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact" class="cta">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Title Container -->
+  <div class="container">
+    <h1>Introduction</h1>
+    <p>Hello! My name is Zaidi, and I’m currently pursuing a Degree in Teknologi Seni Visual at Universiti Malaysia Sabah (UMS). I come from Kg Benoni, Papar, Sabah, and I am proud of my Brunei heritage.
+Standing at 180cm tall, I balance my life between academics, sports, and art. I’m an active basketball and volleyball player, which keeps me disciplined and energetic.
+As an artist, I’m deeply inspired by Impressionism and Semi-Abstract art, exploring ways to reinterpret emotions and cultural motifs through my work. I especially enjoy sculpture-making, using any media available to transform ideas into tangible forms.
+Art, for me, is not just about aesthetics—it’s about storytelling, identity, and pushing boundaries.</p>
+  </div>
+
+  <!-- Subtopik 1: Gambar + Perenggan -->
+  <div class="container">
+    <h2>My Biodata</h2>
+    <img src="https://i.imgur.com/8444gXa.jpeg" alt="Gambar Kite">
+    <p>As an art student at Universiti Malaysia Sabah, I balance my academic journey with a passion for sports and creativity.
+      Every day, I dedicate time to outdoor activities to keep my body fit, whether it’s playing basketball or volleyball.
+      On the basketball court, I can take on the role of a small forward or center because of my height gives me the advantage to dominate as a center, while my ability to shoot and drive makes me versatile as a forward.
+      In volleyball, I play as a middle spiker, again using my height to strengthen the team’s attack and defense. Beyond sports, I find peace in painting and drawing, often turning to impressionism and semi-abstract styles to express my thoughts.
+      Sculpture is another medium I love, especially working with wood and dry clay, though I am now exploring epoxy for my upcoming Matrix exhibition. These pursuits of sports and art are not just hobbies, but essential parts of my identity, keeping me disciplined, creative, and always striving for growth.</p>
+  </div>
+
+  <!-- Subtopik 2: Video YouTube + Perenggan -->
+  <div class="container">
+    <h2>Stuff That Ive Made</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/YWyMrrGVXYk" 
+      title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+    <img src="https://imgur.com/6pphjWY.jpeg" alt="Gambar Kite">
+    <img src="https://imgur.com/YvhRulw.jpeg" alt="Gambar Kite">
+    <p>Berikut merupakan video penerangan saya tentang penghasilan batik canting yang telah saya lakukan di Pusat Kraftangan Sabah di Keningau.</p>
+  </div>
+
+  <!-- Subtopik 3: Audio + Table + Perenggan -->
+  <div class="container">
+    <h2>My Priority?</h2>
+    <audio controls>
+      <source src="https://freemusicarchive.org/music/soundore/children/children-music-free/.mp3" type="audio/mpeg">
+      Browser anda tidak menyokong elemen audio.
+    </audio>
+    <table>
+      <tr>
+        <th>Number 1</th>
+        <th>Number 2</th>
+        <th>Number 3</th>
+      </tr>
+      <tr>
+        <td>Basketball</td>
+        <td>Art</td>
+        <td>Volleyball</td>
+      </tr>
+    </table>
+    <p>It doesn’t really matter whether basketball, volleyball, or art takes the lead as my main priority, because each one shapes me in a unique way and contributes to my growth.
+       Basketball sharpens my discipline, teamwork, and focus; volleyball builds my resilience, communication, and adaptability; while art nurtures my creativity, cultural pride, and self-expression. Together, they form a balance between body, mind, and spirit.
+       Reminding me that my identity isn’t defined by choosing just one path, but by how I embrace all of them as parts of who I am.</p>
+  </div>
+
+  <!-- Comment Form -->
+  <div class="container">
+    <h2>Borang Komen</h2>
+    <form>
+      <input type="text" name="nama" placeholder="Nama anda" required>
+      <input type="email" name="email" placeholder="Email anda" required>
+      <textarea name="komen" rows="5" placeholder="Tulis komen anda di sini..." required></textarea>
+      <button type="submit">Hantar</button>
+    </form>
+  </div>
+
+  <!-- Q&A Session -->
+  <div class="container">
+    <h2>Sesi Soal Jawab</h2>
+    <p>Sila tinggalkan soalan anda di sini dan kami akan cuba menjawabnya secepat mungkin.</p>
+    <form>
+      <input type="text" name="soalan" placeholder="Soalan anda" required>
+      <button type="submit">Hantar Soalan</button>
+    </form>
+  </div>
+
+</body>
+</html>
